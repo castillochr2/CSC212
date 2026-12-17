@@ -1,0 +1,56 @@
+S01 srrdae -> ALLOW
+   search   Searched
+   read     Read
+   read     Read
+   draft    Drafted
+   approve  Approved
+   send     Idle
+S02 srdxdae -> ALLOW
+   search   Searched
+   read     Read
+   draft    Drafted
+   reject   Read
+   draft    Drafted
+   approve  Approved
+   send     Idle
+S03 srde -> VIOLATION
+   search   Searched
+   read     Read
+   draft    Drafted
+   send     Blocked
+S04 srdade -> VIOLATION
+   search   Searched
+   read     Read
+   draft    Drafted
+   approve  Approved
+   draft    Drafted
+   send     Blocked
+S05 dae -> VIOLATION
+   draft    Blocked
+   approve  Blocked
+   send     Blocked
+S06 srdaesrsdae -> ALLOW
+   search   Searched
+   read     Read
+   draft    Drafted
+   approve  Approved
+   send     Idle
+   search   Searched
+   read     Read
+   search   Read
+   draft    Drafted
+   approve  Approved
+   send     Idle
+S07 srda -> INCOMPLETE
+   search   Searched
+   read     Read
+   draft    Drafted
+   approve  Approved
+S08 rdae -> VIOLATION
+   read     Blocked
+   draft    Blocked
+   approve  Blocked
+   send     Blocked
+W x S states: 12 -> after minimizing: 6
+W alone unsafe states: 4
+H unsafe states: 0

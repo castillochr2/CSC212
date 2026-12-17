@@ -1,0 +1,44 @@
+<structure><type>fa</type><automaton>
+<state id="0" name="Idle"><x>100</x><y>200</y><initial/><final/></state>
+<state id="1" name="Searched"><x>230</x><y>200</y></state>
+<state id="2" name="Read"><x>360</x><y>200</y></state>
+<state id="3" name="Drafted"><x>490</x><y>200</y></state>
+<state id="4" name="Approved"><x>620</x><y>200</y></state>
+<state id="5" name="Blocked"><x>750</x><y>200</y></state>
+<transition><from>0</from><to>1</to><read>s</read></transition>
+<transition><from>0</from><to>5</to><read>r</read></transition>
+<transition><from>0</from><to>5</to><read>d</read></transition>
+<transition><from>0</from><to>5</to><read>a</read></transition>
+<transition><from>0</from><to>5</to><read>x</read></transition>
+<transition><from>0</from><to>5</to><read>e</read></transition>
+<transition><from>1</from><to>1</to><read>s</read></transition>
+<transition><from>1</from><to>2</to><read>r</read></transition>
+<transition><from>1</from><to>5</to><read>d</read></transition>
+<transition><from>1</from><to>5</to><read>a</read></transition>
+<transition><from>1</from><to>5</to><read>x</read></transition>
+<transition><from>1</from><to>5</to><read>e</read></transition>
+<transition><from>2</from><to>2</to><read>s</read></transition>
+<transition><from>2</from><to>2</to><read>r</read></transition>
+<transition><from>2</from><to>3</to><read>d</read></transition>
+<transition><from>2</from><to>5</to><read>a</read></transition>
+<transition><from>2</from><to>5</to><read>x</read></transition>
+<transition><from>2</from><to>5</to><read>e</read></transition>
+<transition><from>3</from><to>3</to><read>s</read></transition>
+<transition><from>3</from><to>3</to><read>r</read></transition>
+<transition><from>3</from><to>3</to><read>d</read></transition>
+<transition><from>3</from><to>4</to><read>a</read></transition>
+<transition><from>3</from><to>2</to><read>x</read></transition>
+<transition><from>3</from><to>5</to><read>e</read></transition>
+<transition><from>4</from><to>4</to><read>s</read></transition>
+<transition><from>4</from><to>4</to><read>r</read></transition>
+<transition><from>4</from><to>3</to><read>d</read></transition>
+<transition><from>4</from><to>4</to><read>a</read></transition>
+<transition><from>4</from><to>2</to><read>x</read></transition>
+<transition><from>4</from><to>0</to><read>e</read></transition>
+<transition><from>5</from><to>5</to><read>s</read></transition>
+<transition><from>5</from><to>5</to><read>r</read></transition>
+<transition><from>5</from><to>5</to><read>d</read></transition>
+<transition><from>5</from><to>5</to><read>a</read></transition>
+<transition><from>5</from><to>5</to><read>x</read></transition>
+<transition><from>5</from><to>5</to><read>e</read></transition>
+</automaton></structure>
